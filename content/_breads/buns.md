@@ -9,7 +9,7 @@ ingredients:
   - name: "bread flour"
     quantity: ["350", "2"]
     unit: ["g", "cups"]
-  - name: "cup sugar"
+  - name: "sugar"
     quantity: ["20", "0.125"]
     unit: ["g", "cup"]
   - name: "yeast"
@@ -41,5 +41,3 @@ Knead dough, slowly adding small pieces of butter. Continue kneading for 5 minut
 Form into 8 equally sized buns and place on baking sheet lined with parchment paper. Let rise for 1 hour.
 
 Brush with beaten egg yolk and sesame seeds. Bake at 350F for 30 minutes, rotating half way through.
-
-
